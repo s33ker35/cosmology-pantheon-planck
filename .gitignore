@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+multiverse-env/
+venv_neurosim/
+
+# Data / outputs (large files)
+*.mp4
+*.gif
+*.dat
+*.npz
+*.pkl
+
+# Experiment outputs
+experiments/outputs/
+outputs/
+runs/
+
+# Personal config
+.env
+*.env
+claw.config.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.sublime-project
